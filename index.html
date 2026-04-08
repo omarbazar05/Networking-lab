@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>SUD231--- Réseaux de communication</title>
+    <meta charset="UTF-8" />
+    <style>
+      /* Correction du box-sizing pour éviter le scroll horizontal */
+      * {
+        box-sizing: border-box;
+      }
+
+      html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+        background-color: rgb(16, 118, 197);
+        overflow-x: hidden; 
+      }
+
+      /* Navbar avec deux logos */
+      .navbar {
+        background-color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 30px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        width: 100%;
+        height: 80px;
+      }
+
+      .logo {
+        height: 55px;
+        width: auto;
+      }
+
+      /* Conteneur principal modifié pour remonter le contenu */
+      .main-container {
+        display: flex;
+        flex-direction: column; 
+        justify-content: flex-start; /* Aligne le contenu vers le haut au lieu du centre */
+        align-items: center;     
+        min-height: calc(100vh - 80px); 
+        text-align: center;
+        width: 100%;
+        padding: 20px;
+        padding-top: 8vh; /* Ajustez cette valeur (ex: 5vh pour plus haut, 15vh pour plus bas) */
+      }
+
+      /* Nouveau style pour le titre au milieu */
+      .main-title {
+        color: white;
+        font-size: 2.2rem;
+        margin-bottom: 10px;
+        font-weight: bold;
+      }
+
+      h2 { 
+        color: rgba(255, 255, 255, 0.9); 
+        margin-bottom: 30px; 
+        font-weight: normal;
+      }
+
+      /* Style des boutons */
+      .button {
+        background-color: rgb(255, 255, 255);
+        border: none;
+        color: rgb(16, 118, 197);
+        padding: 12px 40px;
+        text-align: center; 
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        margin: 10px;
+        cursor: pointer;
+        border-radius: 5px;
+        transition: 0.3s;
+        font-weight: bold;
+      }
+
+      .button:hover {
+        background-color: #f0f0f0;
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body>
+
+    <nav class="navbar">
+      <img src="https://www.inpt.ac.ma/sites/default/files/logo.png" alt="Logo Gauche" class="logo">
+      
+      <img src="https://www.inpt.ac.ma/sites/default/files/DocSite/scolarite/7filieres/godigital.png" alt="Logo Droite" class="logo">
+    </nav>
+
+    <div class="main-container">
+      <h1 class="main-title">Lab2 : SUD231 - Réseaux de communication</h1>
+      <h2>Choisissez une option :</h2>
+      
+      <form method="post">
+        <button class="button" type="submit" formaction="/userSignin">Sign in</button>
+        <button class="button" type="submit" formaction="/userSignup">Sign up</button>
+        <button class="button" type="submit" formaction="/aboutLab">About</button>
+      </form>
+    </div>
+
+  </body>
+</html>

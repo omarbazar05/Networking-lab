@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang = "en">
+  <head>
+    <title>SUD231---Réseaux de communication </title>
+    <meta charset="UTF-8" />
+    <style>
+      body {background-color: silver;}
+      h2   {color: black;}
+      p    {color: black;}
+    .button {
+      background-color: green;
+      border: none;
+      color: beige;
+      padding: 8px 36px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 16px;
+      margin: 4px 2px;
+      cursor: pointer;
+    }
+    </style>
+  </head>
+  <body>
+  <header>
+    <h1>Lab2: Searching prime numbers in an interval ...</h1>
+  </header>
+
+  <form method="post">
+
+    <div class="container">
+
+      <label for="lowerBound"><b>From: </b></label>
+      <input type="number" placeholder="Enter lower bound" name="lowerBound" >
+  
+      <label for="upperBound"><b>To: </b></label>
+      <input type="number" placeholder="Enter upper bound" name="upperBound" >
+   </div>
+  <div>
+      <button class = "button" type = "submit" id = "submitButton" formaction = "/computeSubmit"> Submit </button>
+      <button class = "button" type = "submit" id = "goBackButton" formaction = "/userGoBack">    Go back </button>
+      <button class = "button" type = "submit" id = "goHomeButton" formaction = "/goHome">        Go home </button>
+    </div>
+  </form> 
+  </body>
+</html>
